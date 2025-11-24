@@ -1,0 +1,43 @@
+body {
+  font-family: "Outfit", sans-serif;
+  margin: 0px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-color: hsl(212, 45%, 89%);
+  max-width: 1440px;
+  min-width: 375px;
+}
+
+.container {
+  max-width: 360px;
+  margin: auto;
+}
+
+.card {
+  background-color: hsl(0, 0%, 100%);
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.text {
+  padding: 10px 10px;
+  text-align: center;
+}
+
+h2 {
+  color: hsl(218, 44%, 22%);
+  font-weight: 700px;
+}
+
+p {
+  font-size: 17px;
+  color: hsl(216, 15%, 48%);
+  padding: 7px;
+}
